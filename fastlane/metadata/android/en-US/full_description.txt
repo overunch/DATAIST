@@ -1,0 +1,8 @@
+DATAIST is an Android application for monitoring mobile data and Wi-Fi usage.
+
+Features:
+- Monitor mobile data usage.
+- Monitor Wi-Fi usage.
+- Periodic monitoring checks at 20-second intervals.
+- View usage history.
+- Access usage information through a home-screen widget.
