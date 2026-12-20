@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Kotlin
+.kotlin/
+
+# Local machine configuration
+local.properties
+
+# Temporary and backup files
+*.backup
+.DS_Store
+
+# Native build output
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
