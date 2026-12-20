@@ -1,10 +1,14 @@
 # Gradle
 .gradle/
 **/build/
+build/
 
 # Android Studio
 .idea/
 *.iml
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
 
 # Kotlin
 .kotlin/
@@ -15,6 +19,12 @@ local.properties
 # Temporary and backup files
 *.backup
 .DS_Store
+*.log
+
+# Android build outputs
+*.aab
+*.apk
+output-metadata.json
 
 # Native build output
 .externalNativeBuild/
@@ -22,3 +32,13 @@ local.properties
 
 # Captures
 captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# Android profiling
+*.hprof
