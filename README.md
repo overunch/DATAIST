@@ -12,7 +12,7 @@ DATAIST is an Android application for monitoring mobile data and Wi-Fi usage.
 
 ## Version
 
-**Current release:** v1.0
+**Current release:** v1.1
 
 ## License
 
